@@ -44,6 +44,7 @@
             lblS2 = new Label();
             groupBox1 = new GroupBox();
             groupBox2 = new GroupBox();
+            btnShowChart = new Button();
             ((System.ComponentModel.ISupportInitialize)dgvMeasurements).BeginInit();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
@@ -54,15 +55,16 @@
             dgvMeasurements.AllowUserToAddRows = false;
             dgvMeasurements.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvMeasurements.Dock = DockStyle.Fill;
-            dgvMeasurements.Location = new Point(3, 19);
+            dgvMeasurements.Location = new Point(3, 23);
             dgvMeasurements.Name = "dgvMeasurements";
-            dgvMeasurements.Size = new Size(737, 452);
+            dgvMeasurements.RowHeadersWidth = 51;
+            dgvMeasurements.Size = new Size(1122, 612);
             dgvMeasurements.TabIndex = 0;
             // 
             // btnAddAndCalculate
             // 
             btnAddAndCalculate.BackColor = Color.DeepSkyBlue;
-            btnAddAndCalculate.Location = new Point(12, 372);
+            btnAddAndCalculate.Location = new Point(12, 342);
             btnAddAndCalculate.Name = "btnAddAndCalculate";
             btnAddAndCalculate.Size = new Size(150, 53);
             btnAddAndCalculate.TabIndex = 1;
@@ -72,49 +74,49 @@
             // 
             // txtDate
             // 
-            txtDate.Location = new Point(12, 47);
+            txtDate.Location = new Point(12, 35);
             txtDate.Name = "txtDate";
-            txtDate.Size = new Size(150, 23);
+            txtDate.Size = new Size(150, 27);
             txtDate.TabIndex = 2;
             // 
             // txtTime
             // 
-            txtTime.Location = new Point(12, 99);
+            txtTime.Location = new Point(12, 91);
             txtTime.Name = "txtTime";
-            txtTime.Size = new Size(150, 23);
+            txtTime.Size = new Size(150, 27);
             txtTime.TabIndex = 3;
             // 
             // txtInterval
             // 
-            txtInterval.Location = new Point(12, 151);
+            txtInterval.Location = new Point(12, 147);
             txtInterval.Name = "txtInterval";
-            txtInterval.Size = new Size(150, 23);
+            txtInterval.Size = new Size(150, 27);
             txtInterval.TabIndex = 4;
             // 
             // txtLoad
             // 
-            txtLoad.Location = new Point(12, 203);
+            txtLoad.Location = new Point(12, 199);
             txtLoad.Name = "txtLoad";
-            txtLoad.Size = new Size(150, 23);
+            txtLoad.Size = new Size(150, 27);
             txtLoad.TabIndex = 5;
             // 
             // txtS1
             // 
             txtS1.Location = new Point(12, 255);
             txtS1.Name = "txtS1";
-            txtS1.Size = new Size(150, 23);
+            txtS1.Size = new Size(150, 27);
             txtS1.TabIndex = 6;
             // 
             // txtS2
             // 
             txtS2.Location = new Point(12, 309);
             txtS2.Name = "txtS2";
-            txtS2.Size = new Size(150, 23);
+            txtS2.Size = new Size(150, 27);
             txtS2.TabIndex = 7;
             // 
             // lblDate
             // 
-            lblDate.Location = new Point(12, 25);
+            lblDate.Location = new Point(12, 9);
             lblDate.Name = "lblDate";
             lblDate.Size = new Size(100, 23);
             lblDate.TabIndex = 8;
@@ -122,7 +124,7 @@
             // 
             // lblTime
             // 
-            lblTime.Location = new Point(12, 73);
+            lblTime.Location = new Point(12, 65);
             lblTime.Name = "lblTime";
             lblTime.Size = new Size(100, 23);
             lblTime.TabIndex = 9;
@@ -130,7 +132,7 @@
             // 
             // lblInterval
             // 
-            lblInterval.Location = new Point(12, 125);
+            lblInterval.Location = new Point(12, 121);
             lblInterval.Name = "lblInterval";
             lblInterval.Size = new Size(100, 23);
             lblInterval.TabIndex = 10;
@@ -138,7 +140,7 @@
             // 
             // lblLoad
             // 
-            lblLoad.Location = new Point(12, 177);
+            lblLoad.Location = new Point(6, 177);
             lblLoad.Name = "lblLoad";
             lblLoad.Size = new Size(100, 23);
             lblLoad.TabIndex = 11;
@@ -146,7 +148,7 @@
             // 
             // lblS1
             // 
-            lblS1.Location = new Point(12, 229);
+            lblS1.Location = new Point(6, 229);
             lblS1.Name = "lblS1";
             lblS1.Size = new Size(100, 23);
             lblS1.TabIndex = 12;
@@ -154,7 +156,7 @@
             // 
             // lblS2
             // 
-            lblS2.Location = new Point(12, 281);
+            lblS2.Location = new Point(6, 281);
             lblS2.Name = "lblS2";
             lblS2.Size = new Size(100, 25);
             lblS2.TabIndex = 13;
@@ -163,6 +165,7 @@
             // groupBox1
             // 
             groupBox1.BackColor = Color.LightSteelBlue;
+            groupBox1.Controls.Add(btnShowChart);
             groupBox1.Controls.Add(txtDate);
             groupBox1.Controls.Add(lblDate);
             groupBox1.Controls.Add(btnAddAndCalculate);
@@ -179,7 +182,7 @@
             groupBox1.Dock = DockStyle.Left;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(175, 474);
+            groupBox1.Size = new Size(175, 638);
             groupBox1.TabIndex = 14;
             groupBox1.TabStop = false;
             groupBox1.Enter += groupBox1_Enter;
@@ -191,14 +194,25 @@
             groupBox2.Dock = DockStyle.Fill;
             groupBox2.Location = new Point(175, 0);
             groupBox2.Name = "groupBox2";
-            groupBox2.Size = new Size(743, 474);
+            groupBox2.Size = new Size(1128, 638);
             groupBox2.TabIndex = 15;
             groupBox2.TabStop = false;
+            // 
+            // btnShowChart
+            // 
+            btnShowChart.BackColor = Color.BlueViolet;
+            btnShowChart.Location = new Point(12, 418);
+            btnShowChart.Name = "btnShowChart";
+            btnShowChart.Size = new Size(150, 29);
+            btnShowChart.TabIndex = 14;
+            btnShowChart.Text = "Показать график";
+            btnShowChart.UseVisualStyleBackColor = false;
+            btnShowChart.Click += btnShowChart_Click_1;
             // 
             // Form1
             // 
             AutoScaleMode = AutoScaleMode.None;
-            ClientSize = new Size(918, 474);
+            ClientSize = new Size(1303, 638);
             Controls.Add(groupBox2);
             Controls.Add(groupBox1);
             MinimumSize = new Size(934, 513);
@@ -214,5 +228,6 @@
         }
         private GroupBox groupBox1;
         private GroupBox groupBox2;
+        private Button btnShowChart;
     }
 }
