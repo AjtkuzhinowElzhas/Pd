@@ -27,6 +27,7 @@ namespace SoilTestApp
             txtDate.Text = DateTime.Now.ToString("dd.MM.yyyy");
         }
 
+
         // ===== НАСТРОЙКА ТАБЛИЦЫ (12 колонок) =====
         private void SetupTable()
         {
